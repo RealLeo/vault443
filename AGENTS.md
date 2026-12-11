@@ -1,5 +1,11 @@
 # Vault 443 project guidance
 
+For cross-component navigation and change impact, use the local
+`vault443-graph` skill in `.agents/skills/vault443-graph/SKILL.md`.
+`python3 scripts/project_graph.py stats` builds or refreshes the ignored
+SQLite graph. Use `neighbors rpc:GetSnapshot` with the same script to trace
+the shared API. Confirm inferred references against the cited source lines.
+
 For work on `website/`, read and apply the project-local skills in
 `.agents/skills/frontend-design`, `gsap-core`, `gsap-timeline`,
 `gsap-scrolltrigger` and `gsap-performance` before changing design or motion.
